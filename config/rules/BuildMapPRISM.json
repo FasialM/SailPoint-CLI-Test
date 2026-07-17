@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "self": {
+    "id": "fb6875b5f50443dd809da32a973f991d",
+    "name": "BuildMapPRISM",
+    "type": "CONNECTOR_RULE"
+  },
+  "object": {
+    "description": "This rule is used by the JDBC connector to build a map representation of the Resultset.",
+    "type": "JDBCBuildMap",
+    "signature": {
+      "input": [
+        {
+          "name": "log",
+          "description": "The log object associated with the SailPointContext.",
+          "type": null
+        },
+        {
+          "name": "context",
+          "description": "A sailpoint.api.SailPointContext object that can be used to query the database if necessary.",
+          "type": null
+        },
+        {
+          "name": "application",
+          "description": "The application whose data file is being processed.",
+          "type": null
+        },
+        {
+          "name": "schema",
+          "description": "The Schema currently in use.",
+          "type": null
+        },
+        {
+          "name": "state",
+          "description": "A Map containing state information.",
+          "type": null
+        },
+        {
+          "name": "result",
+          "description": "The ResultSet from database.",
+          "type": null
+        },
+        {
+          "name": "connection",
+          "description": "A connection object to connect to database.",
+          "type": null
+        }
+      ],
+      "output": {
+        "name": "map",
+        "description": "A Map of the resource object assembled from the data.",
+        "type": null
+      }
+    },
+    "sourceCode": {
+      "version": "2021-06-03 12:07:32",
+      "script": "\nimport sailpoint.connector.JDBCConnector;\nimport sailpoint.connector.Connector;\nimport java.util.HashMap;\n\n\nHashMap map = JDBCConnector.buildMapFromResultSet(result);\nif (schema.getObjectType().compareTo(Connector.TYPE_ACCOUNT) == 0) {\n    String active = map.get(\"status\");\n    if (active.equals(\"A\")) {\n        map.put(\"IIQDisabled\", false);\n        } else {\n        map.put(\"IIQDisabled\", true);\n    }\n\n    String locked = map.get(\"locked\");\n    if (locked.equals(\"N\")) {\n        map.put(\"IIQLocked\", false);\n        } else {\n        map.put(\"IIQLocked\", true);\n    }\n\n} else if (schema.getObjectType().compareTo(Connector.TYPE_GROUP) == 0) {\n    // Handle Groups here...    \n}\nreturn map;\n"
+    },
+    "attributes": {
+      "sourceVersion": "2021-06-03 12:07:32"
+    },
+    "id": "fb6875b5f50443dd809da32a973f991d",
+    "name": "BuildMapPRISM",
+    "created": "2026-01-28T04:21:05.452Z",
+    "modified": "2026-07-15T03:55:51.365Z"
+  }
+}

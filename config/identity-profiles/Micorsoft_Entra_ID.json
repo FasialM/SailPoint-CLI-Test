@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "self": {
+    "id": "aa2584cc51744a52b04cccb672310f6f",
+    "name": "Micorsoft Entra ID",
+    "type": "IDENTITY_PROFILE"
+  },
+  "object": {
+    "description": "Microsoft Entra ID for test (Non-Employee)",
+    "owner": {
+      "type": "IDENTITY",
+      "id": "3ca3a84641db4c168372dc2742c46343",
+      "name": "yash.mehta"
+    },
+    "priority": 40,
+    "authoritativeSource": {
+      "type": "SOURCE",
+      "id": "b665875ef4c74f06a564e614fbd4dd1c",
+      "name": "Microsoft Entra ID"
+    },
+    "identityRefreshRequired": false,
+    "identityCount": 0,
+    "identityAttributeConfig": {
+      "enabled": true,
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "Microsoft Entra ID",
+              "attributeName": "userPrincipalName",
+              "sourceId": "b665875ef4c74f06a564e614fbd4dd1c"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "Microsoft Entra ID",
+              "attributeName": "mail",
+              "sourceId": "b665875ef4c74f06a564e614fbd4dd1c"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "Microsoft Entra ID",
+              "attributeName": "surname",
+              "sourceId": "b665875ef4c74f06a564e614fbd4dd1c"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "Microsoft Entra ID",
+              "attributeName": "givenName",
+              "sourceId": "b665875ef4c74f06a564e614fbd4dd1c"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "Microsoft Entra ID",
+              "attributeName": "userPrincipalName",
+              "sourceId": "b665875ef4c74f06a564e614fbd4dd1c"
+            }
+          }
+        }
+      ]
+    },
+    "identityExceptionReportReference": null,
+    "hasTimeBasedAttr": false,
+    "id": "aa2584cc51744a52b04cccb672310f6f",
+    "name": "Micorsoft Entra ID",
+    "created": "2026-03-10T01:26:39.032Z",
+    "modified": "2026-07-15T03:55:50.336Z"
+  }
+}

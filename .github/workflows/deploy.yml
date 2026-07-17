@@ -1,0 +1,100 @@
+name: Deploy SailPoint ISC Configuration
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Manual target environment (DEV, UAT, PROD)'
+        required: true
+        default: 'DEV'
+        type: choice
+        options:
+          - DEV
+          - UAT
+          - PROD
+
+  push:
+    branches:
+      - dev
+      - uat
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: >-
+        ${{ 
+          github.event_name == 'workflow_dispatch' && github.event.inputs.environment ||
+          github.ref_name == 'main' && 'PROD' || 
+          github.ref_name == 'uat' && 'UAT' || 
+          'DEV' 
+        }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Utilities
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y curl jq
+
+      - name: Install SailPoint CLI
+        run: |
+          PINNED_VERSION="2.2.12"
+          echo "Downloading SailPoint CLI $PINNED_VERSION..."
+          DOWNLOAD_URL="https://github.com/sailpoint-oss/sailpoint-cli/releases/download/${PINNED_VERSION}/sail_${PINNED_VERSION}_linux_amd64.deb"
+          echo "URL: $DOWNLOAD_URL"
+          curl -L -o sail.deb "$DOWNLOAD_URL"
+          sudo dpkg -i sail.deb
+          rm -f sail.deb
+
+      - name: Check for SailPoint CLI Update
+        run: |
+          PINNED_VERSION="2.2.12"
+          LATEST_VERSION=$(curl -s https://api.github.com/repos/sailpoint-oss/sailpoint-cli/releases/latest | jq -r '.tag_name')
+          # Remove potential 'v' prefix from latest tag for accurate comparison
+          LATEST_CLEAN="${LATEST_VERSION#v}"
+          if [ "$PINNED_VERSION" != "$LATEST_CLEAN" ]; then
+            echo "::warning:: [UPDATE AVAILABLE] A newer version of the SailPoint CLI is available ($LATEST_VERSION). Pinned version is $PINNED_VERSION. Consider updating."
+          else
+            echo "SailPoint CLI is up to date."
+          fi
+
+      - name: Resolve Environment
+        run: |
+          TARGET_ENV=""
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            TARGET_ENV="${{ github.event.inputs.environment }}"
+          elif [[ "${GITHUB_REF_NAME}" == "main" ]]; then
+            TARGET_ENV="PROD"
+          elif [[ "${GITHUB_REF_NAME}" == "uat" ]]; then
+            TARGET_ENV="UAT"
+          else
+            TARGET_ENV="DEV"
+          fi
+          
+          echo "ENV_NAME=$TARGET_ENV" >> $GITHUB_ENV
+          
+          if [[ "$TARGET_ENV" == "PROD" ]]; then
+            echo "SAIL_BASE_URL=${{ secrets.PROD_TENANT_URL }}" >> $GITHUB_ENV
+            echo "SAIL_CLIENT_ID=${{ secrets.PROD_CLIENT_ID }}" >> $GITHUB_ENV
+            echo "SAIL_CLIENT_SECRET=${{ secrets.PROD_CLIENT_SECRET }}" >> $GITHUB_ENV
+          elif [[ "$TARGET_ENV" == "UAT" ]]; then
+            echo "SAIL_BASE_URL=${{ secrets.UAT_TENANT_URL }}" >> $GITHUB_ENV
+            echo "SAIL_CLIENT_ID=${{ secrets.UAT_CLIENT_ID }}" >> $GITHUB_ENV
+            echo "SAIL_CLIENT_SECRET=${{ secrets.UAT_CLIENT_SECRET }}" >> $GITHUB_ENV
+          else
+            echo "SAIL_BASE_URL=${{ secrets.DEV_TENANT_URL }}" >> $GITHUB_ENV
+            echo "SAIL_CLIENT_ID=${{ secrets.DEV_CLIENT_ID }}" >> $GITHUB_ENV
+            echo "SAIL_CLIENT_SECRET=${{ secrets.DEV_CLIENT_SECRET }}" >> $GITHUB_ENV
+          fi
+
+      - name: Run CLI Deployment Script
+        run: |
+          chmod +x scripts/deploy_cli.sh
+          ./scripts/deploy_cli.sh

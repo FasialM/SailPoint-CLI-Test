@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "self": {
+    "id": "cd06dd88bef04bdebc171c3076ebe22d",
+    "name": "User Source",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "cd06dd88bef04bdebc171c3076ebe22d",
+    "name": "User Source",
+    "type": "11235c1e-d799-48ba-8dbc-018ab82a8140",
+    "connectorClass": "",
+    "connectorScriptName": "11235c1e-d799-48ba-8dbc-018ab82a8140",
+    "description": "Non-Authoritative Source for User identity data",
+    "deleteThreshold": 10,
+    "provisionAsCsv": false,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "1ad96756ed3a42d8a98c0e99bbb3e342",
+      "name": "slpt.support"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "PROVISIONING"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "User",
+        "identityAttribute": "id",
+        "displayAttribute": "login",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "UUID of the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "email",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Email of the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "login",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Login of the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "status",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Status of the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "entitlements",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "c670212d51ea473aa8a16f5bb87d33e4",
+              "name": "group"
+            },
+            "description": "Entitlements assigned to the user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          }
+        ],
+        "id": "08f2459c2f4d450b92fb9cb466f5f873",
+        "name": "account",
+        "created": "2026-05-13T18:15:28.180Z",
+        "modified": "2026-07-15T03:55:46.909Z"
+      },
+      {
+        "nativeObjectType": "Group",
+        "identityAttribute": "Entitlement UID",
+        "displayAttribute": "Entitlement Name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "Entitlement ID",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ID of the entitlement",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "Entitlement UID",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Customized unique identifier for the entitlement",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "Entitlement Name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the entitlement",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "c670212d51ea473aa8a16f5bb87d33e4",
+        "name": "group",
+        "created": "2026-05-13T18:15:28.180Z",
+        "modified": "2026-07-15T03:55:47.018Z"
+      }
+    ],
+    "connectorAttributes": {
+      "healthCheckTimeout": 30,
+      "idnProxyType": "sp-connect",
+      "spConnectorSpecId": "11235c1e-d799-48ba-8dbc-018ab82a8140",
+      "deleteThresholdPercentage": 10,
+      "connectionType": "direct",
+      "tenantDomain": "partner20629.mynonemployee.com",
+      "spConnectorInstanceId": "2d9122d5-addf-4194-b937-792da9b5ca47",
+      "cloudCacheUpdate": "1784087747112",
+      "templateApplication": "SailPoint Non-Employee Risk Management Users",
+      "healthy": false,
+      "cloudDisplayName": "User Source",
+      "connectorName": "SailPoint Non-Employee Risk Management Users",
+      "since": "2026-05-14T01:49:30.539Z",
+      "status": "SOURCE_STATE_FAILURE_SOURCE"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "managerCorrelationMapping": null,
+    "provisioningPolicies": [],
+    "managementWorkgroup": null,
+    "passwordPolicies": null
+  }
+}

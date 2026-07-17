@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "self": {
+    "id": "7d9da568cb6849618bdf85b83c447a2b",
+    "name": "HR",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "7d9da568cb6849618bdf85b83c447a2b",
+    "name": "HR",
+    "type": "JDBC",
+    "connectorClass": "sailpoint.connector.JDBCConnector",
+    "connectorScriptName": "jdbc-angularsc",
+    "description": "Human Resources",
+    "deleteThreshold": 10,
+    "provisionAsCsv": false,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "4c038ca923cb4f30b461f07c100d2338",
+      "name": "gavin.leung"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "DIRECT_PERMISSIONS",
+      "DISCOVER_SCHEMA",
+      "ENABLE",
+      "UNLOCK",
+      "PROVISIONING",
+      "GROUP_PROVISIONING",
+      "SYNC_PROVISIONING"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "account",
+        "identityAttribute": "empid",
+        "displayAttribute": "userid",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "empid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "firstname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "lastname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "middlename",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "preferredname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "email",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "alternate_email",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "title",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "country",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "city",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "status",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "empstatus",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "zipcode",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mobile",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "telephone",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "contractStartDate",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "userid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "department",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "lc_state",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "emp_type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "term",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "ftostart",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "ftoend",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "contractEndDate",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "5a78827a390045ed91e863c8f1639ff1",
+        "name": "account",
+        "created": "2026-01-28T04:25:51.789Z",
+        "modified": "2026-07-15T03:55:47.725Z"
+      },
+      {
+        "nativeObjectType": "group",
+        "identityAttribute": "",
+        "displayAttribute": "",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [
+          "PROVISIONING"
+        ],
+        "configuration": {},
+        "attributes": [],
+        "id": "7c8dfcfc493f41ee943456dc88ed6424",
+        "name": "group",
+        "created": "2026-01-28T04:25:51.789Z",
+        "modified": "2026-07-15T03:55:47.863Z"
+      }
+    ],
+    "connectorAttributes": {
+      "healthCheckTimeout": 30,
+      "supportsDeltaAgg": "true",
+      "deltaAggregationEnabled": false,
+      "group.mergeRows": false,
+      "useStoredProcedureTestConn": false,
+      "isAdvance": "false",
+      "mergeRows": false,
+      "useStoredProcedureGetObject": false,
+      "connectionType": "direct",
+      "enableProvisioningFeature": true,
+      "appTemplateData": "{\"whiteListedAttributes\":[\"enableProvisioningFeature\"]}",
+      "useStoredProcedureDirectPermission": false,
+      "driverClass": "com.mysql.cj.jdbc.Driver",
+      "jdbcExceptionBucketing": true,
+      "useExecuteQuery": false,
+      "connector_files": "mysql-connector-java-8.0.22.jar,PRISMProvisioning-1.0.6.jar",
+      "testConnQuery": "select * from hs_hr_employee limit 1;",
+      "cloudIdentityProfileName": "HR",
+      "sourceConnected": true,
+      "deltaTable": "USER_DELTA",
+      "connectorFileUploadHistory": {
+        "PRISMProvisioning-1.0.6.jar": "2026-01-28T04:25:59.854656Z"
+      },
+      "isPermissionEnabled": false,
+      "deleteThresholdPercentage": 10,
+      "url": "jdbc:mysql://10.0.0.61/orangehrm_mysql",
+      "SQL": "select emp.employee_id as empid,  emp.emp_firstname as firstname,  emp.emp_lastname as lastname,  emp.emp_middle_name as middlename,  emp.custom2 as preferredname, emp.emp_work_email as email, emp.emp_oth_email as alternate_email, job.job_title as title,  loc.country_code as country,  loc.city as city,  mgr.employee_id as manager,  stat.name as status,  emp.emp_status as empstatus,  emp.emp_zipcode as zipcode,  emp.emp_mobile as mobile,  emp.emp_work_telephone as telephone,  contract.econ_extend_start_date as contractStartDate,  concat(emp.emp_firstname, '.', emp.emp_lastname) as userid,  dept.name as department,  SUBSTRING_INDEX(stat.name, ' ', 1) AS lc_state,  SUBSTRING_INDEX(SUBSTRING_INDEX(stat.name, ' ', 2), ' ', -1) AS emp_type,  CASE WHEN emp.termination_id IS NOT NULL or stat.name like 'Inactive%' THEN True ELSE False END as term,  ftostart,  ftoend,  contract.econ_extend_start_date as contractStartDate,  contract.econ_extend_end_date as contractEndDate from hs_hr_employee as emp  left outer join   (select    ohrm_leave.emp_number,    min(ohrm_leave.date) as ftostart,    max(ohrm_leave.date) as ftoend   from ohrm_leave group by ohrm_leave.emp_number)   as fto on fto.emp_number=emp.emp_number  left outer join hs_hr_emp_contract_extend as contract on contract.emp_number=emp.emp_number  left outer join ohrm_job_title as job on emp.job_title_code=job.id  left outer join hs_hr_emp_reportto as empmgr on emp.emp_number=empmgr.erep_sub_emp_number  left outer join hs_hr_employee as mgr on empmgr.erep_sup_emp_number=mgr.emp_number  left outer join hs_hr_emp_locations as emploc on emp.emp_number=emploc.emp_number  left outer join ohrm_location as loc on emploc.location_id=loc.id  left outer join ohrm_employment_status as stat on emp.emp_status=stat.id  left outer join ohrm_subunit as dept on emp.work_station=dept.id  left outer join ohrm_emp_termination as term on emp.emp_number=term.emp_number  order by userid;",
+      "cloudAuthoritativeSourcePrecedence": 20,
+      "cloudCacheUpdate": "1784087747961",
+      "templateApplication": "JDBC Template",
+      "encrypted": "password,group.password",
+      "group.isPermissionEnabled": false,
+      "healthy": false,
+      "cloudDisplayName": "HR",
+      "connectorName": "JDBC",
+      "useStoredProcedureSqlStmt": false,
+      "user": "orangehrm",
+      "since": "2026-01-29T21:57:45.588Z",
+      "status": "SOURCE_STATE_FAILURE_CLUSTER"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "managerCorrelationMapping": {
+      "identityAttributeName": "identificationNumber",
+      "accountAttributeName": "manager"
+    },
+    "provisioningPolicies": [],
+    "managementWorkgroup": null,
+    "passwordPolicies": null
+  }
+}

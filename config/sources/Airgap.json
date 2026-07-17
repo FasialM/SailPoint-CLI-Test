@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "self": {
+    "id": "ee1db6604f0c47028f35994ad9bef46d",
+    "name": "Airgap",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "ee1db6604f0c47028f35994ad9bef46d",
+    "name": "Airgap",
+    "type": "DelimitedFile",
+    "connectorClass": "sailpoint.connector.delimitedfile.DelimitedFileConnector",
+    "connectorScriptName": "delimited-file-angularsc",
+    "description": "Requires manual provisioning via ServiceNow ticketing.",
+    "deleteThreshold": 10,
+    "provisionAsCsv": true,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "4c038ca923cb4f30b461f07c100d2338",
+      "name": "gavin.leung"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "DIRECT_PERMISSIONS",
+      "DISCOVER_SCHEMA",
+      "NO_RANDOM_ACCESS"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "User",
+        "identityAttribute": "id",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique ID for the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name of the account - typical username etc",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "givenName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The first or given name of the user associated with the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "familyName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The last, family name, or surname of the user associated with the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "e-mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The primary e-mail address of the user associated with the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "location",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The location associated with this account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Reference to the manager of this particular account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "groups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "c71f1495eb4e494da2236113de1d900f",
+              "name": "group"
+            },
+            "description": "The groups, roles etc. that reference account group objects",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          }
+        ],
+        "id": "2035acdabb2d4eca992e7b4e0cac208c",
+        "name": "account",
+        "created": "2026-01-28T04:25:48.364Z",
+        "modified": "2026-07-15T03:55:49.871Z"
+      },
+      {
+        "nativeObjectType": "Group",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "privileged",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "schema",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "c71f1495eb4e494da2236113de1d900f",
+        "name": "group",
+        "created": "2026-01-28T04:25:48.364Z",
+        "modified": "2026-07-15T03:55:49.968Z"
+      }
+    ],
+    "connectorAttributes": {
+      "mergeColumns": [
+        "groups"
+      ],
+      "group.mergeRows": false,
+      "group.delimiter": ",",
+      "mergeRows": true,
+      "group.filetransport": "local",
+      "partitionMode": "disabled",
+      "connectionType": "file",
+      "group.host": "local",
+      "delimiter": ",",
+      "host": "local",
+      "indexColumns": [
+        "id"
+      ],
+      "commentCharacter": "#",
+      "hasHeader": true,
+      "filterEmptyRecords": true,
+      "filetransport": "local",
+      "deleteThresholdPercentage": 10,
+      "group.filterEmptyRecords": true,
+      "group.hasHeader": true,
+      "group.partitionMode": "disabled",
+      "labels": [
+        "standard"
+      ],
+      "group.columnNames": [
+        "id",
+        "name",
+        "displayName",
+        "description",
+        "privileged",
+        "schema"
+      ],
+      "templateApplication": "DelimitedFile Template",
+      "indexColumn": "id",
+      "healthy": true,
+      "cloudDisplayName": "Airgap",
+      "connectorName": "Delimited File",
+      "cloudOriginalApplicationType": "Delimited File",
+      "since": "2026-01-28T04:53:29.794Z",
+      "status": "SOURCE_STATE_HEALTHY"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "managerCorrelationMapping": null,
+    "provisioningPolicies": [
+      {
+        "name": "Create Policy",
+        "description": "Create Policy",
+        "usageType": "CREATE",
+        "fields": [
+          {
+            "name": "id",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "name",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "givenName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "familyName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "e-mail",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "location",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "manager",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          },
+          {
+            "name": "groups",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+          }
+        ]
+      }
+    ],
+    "managementWorkgroup": null,
+    "passwordPolicies": null
+  }
+}

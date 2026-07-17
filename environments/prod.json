@@ -1,0 +1,5 @@
+{
+  "environment": "PROD",
+  "domainPath": "prod.company.local",
+  "forestAdminPassword": "Yash1234!"
+}

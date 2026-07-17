@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "self": {
+    "id": "d184060380be400dac0851106d011620",
+    "name": "PRISM",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "d184060380be400dac0851106d011620",
+    "name": "PRISM",
+    "type": "JDBC",
+    "connectorClass": "sailpoint.connector.JDBCConnector",
+    "connectorScriptName": "jdbc-angularsc",
+    "description": "PRISM (Purchasing, Resourcing, Information Systems Management) Application.",
+    "deleteThreshold": 10,
+    "provisionAsCsv": false,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "4c038ca923cb4f30b461f07c100d2338",
+      "name": "gavin.leung"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "DISCOVER_SCHEMA",
+      "ENABLE",
+      "UNLOCK",
+      "PROVISIONING",
+      "GROUP_PROVISIONING",
+      "SYNC_PROVISIONING"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "account",
+        "identityAttribute": "login",
+        "displayAttribute": "login",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "login",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "first",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "last",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "groups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "4116f7f98e324d0e8677b01edcd727fa",
+              "name": "group"
+            },
+            "description": null,
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "password",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "status",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "locked",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "lastLogin",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "66a5a09f866d478eba56994636ee0200",
+        "name": "account",
+        "created": "2026-01-28T04:26:00.421Z",
+        "modified": "2026-07-15T03:55:35.033Z"
+      },
+      {
+        "nativeObjectType": "group",
+        "identityAttribute": "name",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [
+          "PROVISIONING"
+        ],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "description",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "4116f7f98e324d0e8677b01edcd727fa",
+        "name": "group",
+        "created": "2026-01-28T04:26:00.421Z",
+        "modified": "2026-07-15T03:55:35.323Z"
+      }
+    ],
+    "connectorAttributes": {
+      "healthCheckTimeout": 30,
+      "mergeColumns": [
+        "groups"
+      ],
+      "supportsDeltaAgg": "true",
+      "deltaAggregationEnabled": "false",
+      "group.mergeRows": false,
+      "useStoredProcedureTestConn": false,
+      "isAdvance": "false",
+      "mergeRows": true,
+      "useStoredProcedureGetObject": false,
+      "connectionType": "direct",
+      "usePrepareCall": false,
+      "enableProvisioningFeature": true,
+      "appTemplateData": "{\"whiteListedAttributes\":[\"enableProvisioningFeature\"]}",
+      "driverClass": "com.mysql.cj.jdbc.Driver",
+      "connector_files": "PRISMProvisioning-1.0.6.jar,mysql-connector-java-8.0.28.jar",
+      "indexColumns": [
+        "login"
+      ],
+      "jdbcProvisionRule": "PrismProvisioning Rule Adapter",
+      "testConnSQL": "select * from prism.users",
+      "group": "[SQL:select * from prism.groups, getObjectSQL:select * from prism.groups where name = '$(identity)']",
+      "deltaTable": "USER_DELTA",
+      "connectorFileUploadHistory": {
+        "mysql-connector-java-8.0.28.jar": "2026-01-28T04:26:03.890145Z",
+        "PRISMProvisioning-1.0.6.jar": "2026-01-28T04:26:03.264483Z"
+      },
+      "isPermissionEnabled": false,
+      "deleteThresholdPercentage": 10,
+      "useForAccounts": "true",
+      "group.useStoredProcedureSqlStmt": false,
+      "url": "jdbc:mysql://10.0.0.61/prism",
+      "SQL": "select U.login,U.description,U.first,U.last,U.password,U.status,U.locked,U.lastLogin,UG.group_name as 'groups' from prism.users as U left join prism.users_groups as UG on U.login=UG.login order by login",
+      "group.useStoredProcedureGetObject": false,
+      "cloudCacheUpdate": "1784087735426",
+      "templateApplication": "JDBC Template",
+      "group.isPermissionEnabled": false,
+      "group.SQL": "select * from prism.groups",
+      "healthy": false,
+      "cloudDisplayName": "PRISM",
+      "connectorName": "JDBC",
+      "getObjectSQL": "select U.login,U.description,U.first,U.last,U.password,U.status,U.locked,U.lastLogin,UG.group_name as 'groups' from prism.users as U left join prism.users_groups as UG on U.login=UG.login where U.login = '$(identity)'",
+      "buildMapRule": "BuildMapPRISM",
+      "useStoredProcedureSqlStmt": false,
+      "group.getObjectSQL": "select * from prism.groups where name = '$(identity)'",
+      "user": "root",
+      "since": "2026-01-29T21:57:54.535Z",
+      "status": "SOURCE_STATE_FAILURE_CLUSTER",
+      "md5": "05761cf340927f016b30408f2ce26dbe"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "managerCorrelationMapping": null,
+    "provisioningPolicies": [
+      {
+        "name": "Account",
+        "description": null,
+        "usageType": "CREATE",
+        "fields": [
+          {
+            "name": "first",
+            "transform": {
+              "attributes": {
+                "name": "firstname"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "last",
+            "transform": {
+              "attributes": {
+                "name": "lastname"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "login",
+            "transform": {
+              "attributes": {
+                "name": "uid"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {
+              "template": "$(firstname).$(lastname)$(uniqueCounter)"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "status",
+            "transform": {
+              "attributes": {
+                "value": "A"
+              },
+              "type": "static"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "locked",
+            "transform": {
+              "attributes": {
+                "value": "N"
+              },
+              "type": "static"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          }
+        ]
+      }
+    ],
+    "managementWorkgroup": null,
+    "passwordPolicies": [
+      {
+        "type": "PASSWORD_POLICY",
+        "id": "5e0858f26d15429da2dda0837c4fc8d8",
+        "name": "Default Policy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "self": {
+    "id": "f125af2e-4aab-4a0c-84f0-b8ad9dc65db0",
+    "name": "Developer Administrator Violation",
+    "type": "SOD_POLICY"
+  },
+  "object": {
+    "secondaryOwnerRefs": [],
+    "allowedControls": [],
+    "level": "HIGH",
+    "description": "Developer Administrator Violation",
+    "ownerRef": {
+      "type": "IDENTITY",
+      "id": "4c038ca923cb4f30b461f07c100d2338",
+      "name": "gavin.leung"
+    },
+    "creatorRef": {
+      "type": "IDENTITY",
+      "id": "1ad96756ed3a42d8a98c0e99bbb3e342",
+      "name": "SailPoint Support"
+    },
+    "externalPolicyReference": "See section 23 of Employee Handbook on Data Handling",
+    "policyQuery": "@access(id:1b6d9bf273f63ca39e9ced7dc8acbacf OR id:e4bd5d60cdf1375fb46033a3f6f5e3c4) AND @access(id:b626ec35c2c23d55bdc9e3ccc9832b92)",
+    "compensatingControls": "Controls go here",
+    "correctionAdvice": "Advice goes here",
+    "tags": [
+      "CUSTOM123"
+    ],
+    "state": "ENFORCED",
+    "scheduled": false,
+    "creatorId": "1ad96756ed3a42d8a98c0e99bbb3e342",
+    "modifierId": null,
+    "violationOwnerAssignmentConfig": {
+      "assignmentRule": "MANAGER",
+      "ownerRef": null
+    },
+    "type": "CONFLICTING_ACCESS_BASED",
+    "conflictingAccessCriteria": {
+      "leftCriteria": {
+        "name": "Administrator",
+        "criteriaList": [
+          {
+            "type": "ENTITLEMENT",
+            "id": "1b6d9bf273f63ca39e9ced7dc8acbacf",
+            "name": "SysAdministration"
+          },
+          {
+            "type": "ENTITLEMENT",
+            "id": "e4bd5d60cdf1375fb46033a3f6f5e3c4",
+            "name": "Admins"
+          }
+        ]
+      },
+      "rightCriteria": {
+        "name": "Developer",
+        "criteriaList": [
+          {
+            "type": "ENTITLEMENT",
+            "id": "b626ec35c2c23d55bdc9e3ccc9832b92",
+            "name": "Development"
+          }
+        ]
+      }
+    },
+    "id": "f125af2e-4aab-4a0c-84f0-b8ad9dc65db0",
+    "name": "Developer Administrator Violation",
+    "created": "2026-01-28T05:11:40Z",
+    "modified": "2026-01-28T05:11:40Z"
+  }
+}

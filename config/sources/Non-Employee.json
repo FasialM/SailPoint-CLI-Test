@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "self": {
+    "id": "0624562cda784144882030e4b474b9ba",
+    "name": "Non-Employee",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "0624562cda784144882030e4b474b9ba",
+    "name": "Non-Employee",
+    "type": "Non-Employee",
+    "connectorClass": "com.sailpoint.connector.NesrConnector",
+    "connectorScriptName": "non-employee",
+    "description": "This source is for all Non-Employee indetities such as contractor, vendors etc",
+    "deleteThreshold": 10,
+    "provisionAsCsv": false,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "3ca3a84641db4c168372dc2742c46343",
+      "name": "yash.mehta"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "NO_RANDOM_ACCESS"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "user",
+        "identityAttribute": "id",
+        "displayAttribute": "accountName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "id",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "accountName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Account Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "firstName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "First Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "lastName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Last Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "phone",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Phone",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "email",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Email",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Manager's name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "startDate",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Start Date",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "endDate",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "End Date",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "usertype",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "767b6a7a87584b2c8ecb0c028423eeb2",
+        "name": "account",
+        "created": "2026-03-04T00:48:01.568Z",
+        "modified": "2026-07-15T03:55:42.304Z"
+      },
+      {
+        "nativeObjectType": "group",
+        "identityAttribute": "",
+        "displayAttribute": "",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [],
+        "id": "3035f1f64db7416baad895bbd3741b1f",
+        "name": "group",
+        "created": "2026-03-04T00:48:01.568Z",
+        "modified": "2026-07-15T03:55:42.390Z"
+      }
+    ],
+    "connectorAttributes": {
+      "cloudAuthoritativeSourcePrecedence": 30,
+      "templateApplication": "Non-Employee Source Template",
+      "healthy": true,
+      "deleteThresholdPercentage": 10,
+      "cloudDisplayName": "Non-Employee",
+      "connectorName": "Non-Employee",
+      "connectionType": "file",
+      "cloudIdentityProfileName": "Non-employee",
+      "since": "2026-03-04T01:16:44.097Z",
+      "status": "SOURCE_STATE_HEALTHY"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": [
+        {
+          "complex": false,
+          "property": "name",
+          "operation": "EQ",
+          "value": "accountName",
+          "ignoreCase": false,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 1
+        },
+        {
+          "complex": false,
+          "property": "email",
+          "operation": "EQ",
+          "value": "email",
+          "ignoreCase": false,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 2
+        }
+      ],
+      "id": "2c01e1874dfd41f9900d1ae77fff72cd",
+      "name": "0624562cda784144882030e4b474b9ba Account Correlation Config"
+    },
+    "managerCorrelationMapping": {
+      "identityAttributeName": "name",
+      "accountAttributeName": "manager"
+    },
+    "provisioningPolicies": [],
+    "managementWorkgroup": null,
+    "passwordPolicies": null
+  }
+}

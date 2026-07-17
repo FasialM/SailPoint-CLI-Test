@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "self": {
+    "id": "9aacbf0620c045afbb1d4ac8d807aafa",
+    "name": "App_Testdata_CustomizationRule",
+    "type": "CONNECTOR_RULE"
+  },
+  "object": {
+    "description": null,
+    "type": "BuildMap",
+    "signature": {
+      "input": [],
+      "output": null
+    },
+    "sourceCode": {
+      "version": "1.0",
+      "script": "import sailpoint.object.ResourceObject;\nimport sailpoint.api.SailPointContext;\nimport java.util.Map;\n\n// Javadoc Spec: context represents sailpoint.api.SailPointContext\n// Javadoc Spec: object represents sailpoint.object.ResourceObject aggregated attributes\n// Javadoc Spec: application represents sailpoint.object.Application source configuration\n\nif (object != null) {\n    String email = (String) object.getAttribute(\"EmailID\");\n    String secondCol = (String) object.getAttribute(\"SecondColumn\");\n    if (email != null && secondCol != null) {\n        // Concatenate Email ID (first column) and the second column during flat file aggregation\n        object.setAttribute(\"EmailID\", email + \"_\" + secondCol);\n    }\n}\nreturn object;"
+    },
+    "attributes": {
+      "sourceVersion": "1.0",
+      "sourceType": "delimited"
+    },
+    "id": "9aacbf0620c045afbb1d4ac8d807aafa",
+    "name": "App_Testdata_CustomizationRule",
+    "created": "2026-06-12T01:57:12.430Z",
+    "modified": "2026-07-15T03:55:51.324Z"
+  }
+}

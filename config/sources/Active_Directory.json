@@ -1,0 +1,1865 @@
+{
+  "version": 1,
+  "self": {
+    "id": "1a7831beaab844c9a72a711572dcd5f2",
+    "name": "Active Directory",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "1a7831beaab844c9a72a711572dcd5f2",
+    "name": "Active Directory",
+    "type": "Active Directory - Direct",
+    "connectorClass": "sailpoint.connector.ADLDAPConnector",
+    "connectorScriptName": "active-directory-angularsc",
+    "description": "Active Directory Users",
+    "deleteThreshold": 10,
+    "provisionAsCsv": false,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "4c038ca923cb4f30b461f07c100d2338",
+      "name": "gavin.leung"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "AUTHENTICATE",
+      "ENABLE",
+      "MANAGER_LOOKUP",
+      "SEARCH",
+      "UNLOCK",
+      "UNSTRUCTURED_TARGETS",
+      "PROVISIONING",
+      "GROUP_PROVISIONING",
+      "SYNC_PROVISIONING",
+      "PASSWORD",
+      "CURRENT_PASSWORD",
+      "GROUPS_HAVE_MEMBERS",
+      "NO_PERMISSIONS_PROVISIONING",
+      "NO_GROUP_PERMISSIONS_PROVISIONING"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "User",
+        "identityAttribute": "distinguishedName",
+        "displayAttribute": "sAMAccountName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "businessCategory",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "business category",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "carLicense",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "vehicle license or registration plate",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "cn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "common name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "departmentNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "identifies a department within an organization",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "descriptive information",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "destinationIndicator",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "destination indicator",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "preferred name to be used when displaying entries",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "distinguishedName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "distinguished name for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "employeeNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "numerically identifies an employee within an organization",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "employeeType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "type of employment for a person",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "facsimileTelephoneNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Facsimile (Fax) Telephone Number",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "givenName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "first name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "homePhone",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "home telephone number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "homePostalAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "home postal address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "initials",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "initials of some or all of names, but not the surname(s).",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "internationaliSDNNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "international ISDN number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "l",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "city",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "RFC822 Mailbox",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "DN of manager",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mobile",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "mobile telephone number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "o",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "organization this object belongs to",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "ou",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "organizational unit this object belongs to",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "pager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "pager telephone number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "physicalDeliveryOfficeName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Physical Delivery Office Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "postOfficeBox",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Post Office Box",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "postalAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "postal address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "postalCode",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "postal code",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "preferredDeliveryMethod",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "preferred delivery method",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "preferredLanguage",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "preferred written or spoken language for a person",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "registeredAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "registered postal address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roomNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "room number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "secretary",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "DN of secretary",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "seeAlso",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "DN of related object",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "sn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "last (family) name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "st",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "state or province which this object resides in",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "street",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "street address of this object",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "telephoneNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Telephone Number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "teletexTerminalIdentifier",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Teletex Terminal Identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "telexNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Telex Number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "title",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "title associated with the entity",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "uid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "user identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectClass",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "object classes of the entity",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "a80283bb5c5c4a5ab48142db7225dec6",
+              "name": "group"
+            },
+            "description": "Group Membership",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "objectSid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Windows Security Identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectguid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object globally unique identifier ",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "sAMAccountName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "sAMAccountName",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "primaryGroupID",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "RID of users primary group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "primaryGroupDN",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "DN of users primary group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "accountFlags",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of the flags enabled on an account",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "department",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "User's department",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msNPCallingStationID",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "CallingStationID",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msRADIUSFramedRoute",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Static Routes for Dial-In connection",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msNPAllowDialin",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Is dial-in allowed",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msRADIUSCallbackNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Callback Number",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msRADIUSFramedIPAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Define Static IP Address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Alias",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "homeMDB",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Database",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msExchHideFromAddressLists",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Hide from Exchange address lists",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msRTCSIP-UserEnabled",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "User enabled for Lync Server",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "SipAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Lync sipAddress",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "RegistrarPool",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Lync Registrar pool",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "LyncPinSet",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Lync user pin set status",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "LyncPinLockedOut",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Lync user pin lock status",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "pwdLastSet",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Time of last password reset",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-PrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the entity in the format \"NetBIOS domain name\\sAMAccountName\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "userPrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique name of the entity within the domain, in the format \"name@domain\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "externalEmailAddress",
+            "nativeName": "targetAddress",
+            "type": "STRING",
+            "schema": null,
+            "description": "External email address of Mail User",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "dNSHostName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Fully Qualified Domain Name for the Service Account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-ManagedPasswordInterval",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Password change interval in days for the Managed Service Account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-SupportedEncryptionTypes",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Supported Encryption Types for the Managed Service Account",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-GroupMSAMembership",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Principals allowed to use Group Managed Service Account",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-AllowedToActOnBehalfOfOtherIdentity",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Principals that can act on the behalf of Group Managed Service Account",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "servicePrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Service principal names for the Service Account",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of Active Directory object",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "shadowAccountDN",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "DistinguishedName of the Linked Mailbox shadow account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "shadowAccountGuid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ObjectGuid of the Linked Mailbox shadow account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msExchRecipientTypeDetails",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the Microsoft Exchange recipient object",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "memberOfSharedMailbox",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "d51960e661344c8ead5f4be70ac271a5",
+              "name": "sharedMailbox"
+            },
+            "description": "List of Shared Mailboxes to which user has permissions",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "NetBIOSName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Domain NetBIOS Name of the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "employeeID",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Numerically identifies an employee within an organization",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "company",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Company name of an Employee",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "accountExpires",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Expiration time for the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "streetAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Street address of an employee/user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "userAccountControl",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Flags that control the behavior of the user account.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "c",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The country/region in the address of the user/employee",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "co",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies the country/region code for the user's language of choice",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "proxyAddresses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "By which a Microsoft Exchange Server recipient object is recognized in a foreign mail system",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "division",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The user's division.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "31c75023a3d447c1bd0b9ccc08fadbb4",
+        "name": "account",
+        "created": "2026-01-28T04:25:47.392Z",
+        "modified": "2026-07-15T03:55:38.817Z"
+      },
+      {
+        "nativeObjectType": "Group",
+        "identityAttribute": "distinguishedName",
+        "displayAttribute": "sAMAccountName",
+        "hierarchyAttribute": "memberOf",
+        "includePermissions": false,
+        "features": [
+          "PROVISIONING",
+          "NO_PERMISSIONS_PROVISIONING",
+          "GROUPS_HAVE_MEMBERS"
+        ],
+        "configuration": {
+          "groupMemberAttribute": "member"
+        },
+        "attributes": [
+          {
+            "name": "cn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "common name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "distinguishedName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "distinguished name for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "o",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "organization this object belongs to",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "ou",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "organizational unit this object belongs to",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "owner",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "owner (of the object)",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "descriptive information",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Membership",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectSid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Windows Security Identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectguid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object globally unique identifier ",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Distribution Group Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "GroupType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Type",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "GroupScope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Scope",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "sAMAccountName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "sAMAccountName",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-PrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the entity in the format \"NetBIOS domain name\\sAMAccountName\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "NetBIOSName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Domain NetBIOS Name of the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "a80283bb5c5c4a5ab48142db7225dec6",
+        "name": "group",
+        "created": "2026-01-28T04:25:47.393Z",
+        "modified": "2026-07-15T03:55:39.147Z"
+      },
+      {
+        "nativeObjectType": "sharedMailbox",
+        "identityAttribute": "distinguishedName",
+        "displayAttribute": "msDS-PrincipalName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "cn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "common name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "distinguishedName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "distinguished name for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "descriptive information",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectSid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Windows Security Identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectguid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object globally unique identifier ",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Distribution Group Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "msDS-PrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the entity in the format \"NetBIOS domain name\\sAMAccountName\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "fullAccess",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of user mailbox having full access permission on the Shared Mailbox",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "sendAs",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of user mailbox having 'Send As' permission on the Shared Mailbox",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "sendOnBehalf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of user mailbox having 'Send on behalf' permission on the Shared Mailbox",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Memberships",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "sAMAccountName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "sAMAccountName of the Shared Mailbox",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "homeMDB",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Database",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "d51960e661344c8ead5f4be70ac271a5",
+        "name": "sharedMailbox",
+        "created": "2026-01-28T04:25:47.393Z",
+        "modified": "2026-07-15T03:55:39.328Z"
+      }
+    ],
+    "connectorAttributes": {
+      "healthCheckTimeout": 30,
+      "forestSettings": [
+        {
+          "isResourceForest": false,
+          "forestName": "SERI",
+          "authorizationType": "simple",
+          "useSSL": false
+        }
+      ],
+      "deltaAggregationEnabled": "false",
+      "deltaIterationMode": "dirSync",
+      "IQServicePort": "5051",
+      "groupMemberAttribute": "member",
+      "pageSize": "500",
+      "connectionType": "direct",
+      "disableSort": "false",
+      "enableProvisioningFeature": true,
+      "appTemplateData": "{\"whiteListedAttributes\":[\"enableProvisioningFeature\"]}",
+      "preloadEntitlements": "false",
+      "validateGC": true,
+      "authorizationType": "simple",
+      "buildPartialROOnAuthentication": true,
+      "manageLync": "false",
+      "sourceConnected": true,
+      "domainSettings": [
+        {
+          "servers": [
+            "10.0.0.61"
+          ],
+          "port": 389,
+          "forestName": "SERI",
+          "authorizationType": "simple",
+          "user": "SERI\\administrator",
+          "domainDN": "DC=seri,DC=sailpointdemo,DC=com",
+          "useSSL": false
+        }
+      ],
+      "searchScope": "SUBTREE",
+      "group.searchScope": "SUBTREE",
+      "rollbackCreatedAccountOnError": "false",
+      "useSSL": "false",
+      "IQServiceHost": "10.0.0.61",
+      "cloudCacheUpdate": "1784087739479",
+      "port": "389",
+      "upgraderSkip": "true",
+      "connectorName": "Active Directory",
+      "secondaryPort": "5052",
+      "lyncAttributes": "RegistrarPool,SipAddressType,SipAddress,SipDomain,msRTCSIP-UserEnabled",
+      "since": "2026-05-01T02:55:34.268Z",
+      "status": "SOURCE_STATE_FAILURE_CLUSTER",
+      "supportsDeltaAgg": "true",
+      "authSearchAttributes": [
+        "sAMAccountName"
+      ],
+      "enableSMBForIDN": "false",
+      "useTLSForIQService": false,
+      "IQServiceUser": "SERI\\administrator",
+      "enforcePasswordPolicy": "false",
+      "useHasMoreElements": "false",
+      "ADAppVersion": "V2",
+      "manageRecycleBin": false,
+      "ldapExtendedControls": [
+        "1.2.840.113556.1.4.1339"
+      ],
+      "deleteThresholdPercentage": 10,
+      "deletedObjectsContainer": "CN=Deleted Objects,DOMAIN",
+      "secondaryTlsPort": "0",
+      "templateApplication": "Active Directory Template",
+      "encrypted": "forestAdminPassword,IQServicePassword",
+      "healthy": false,
+      "aiqAccountName": "sAMAccountName",
+      "cloudDisplayName": "Active Directory",
+      "disableFspAggregation": "false",
+      "searchDNs": [
+        {
+          "groupMembershipSearchDN": "OU=Demo,DC=seri,DC=sailpointdemo,DC=com",
+          "searchDN": "OU=Demo,DC=seri,DC=sailpointdemo,DC=com"
+        }
+      ],
+      "groupHierarchyAttribute": "memberOf"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": [
+        {
+          "complex": false,
+          "property": "email",
+          "operation": "EQ",
+          "value": "mail",
+          "ignoreCase": false,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 1
+        },
+        {
+          "complex": false,
+          "property": "name",
+          "operation": "EQ",
+          "value": "sAMAccountName",
+          "ignoreCase": false,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 2
+        },
+        {
+          "complex": false,
+          "property": "displayName",
+          "operation": "EQ",
+          "value": "displayName",
+          "ignoreCase": false,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 3
+        }
+      ],
+      "id": "00fc12b663b4419d9af7d40425a8af74",
+      "name": "1a7831beaab844c9a72a711572dcd5f2 Account Correlation Config"
+    },
+    "managerCorrelationMapping": null,
+    "provisioningPolicies": [
+      {
+        "name": "Account",
+        "description": null,
+        "usageType": "CREATE",
+        "fields": [
+          {
+            "name": "ObjectType",
+            "transform": {
+              "attributes": {
+                "value": "User"
+              },
+              "type": "static"
+            },
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "distinguishedName",
+            "transform": {
+              "attributes": {
+                "name": "Create Unique Account ID"
+              },
+              "type": "rule"
+            },
+            "attributes": {
+              "template": "CN=$(firstname) $(lastname)$(uniqueCounter), OU=Demo,DC=seri,DC=sailpointdemo,DC=com",
+              "cloudMaxUniqueChecks": "50",
+              "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "sAMAccountName",
+            "transform": {
+              "attributes": {
+                "name": "Create Unique LDAP Attribute"
+              },
+              "type": "rule"
+            },
+            "attributes": {
+              "template": "$(firstname).$(lastname)$(uniqueCounter)",
+              "cloudMaxUniqueChecks": "50",
+              "cloudMaxSize": "20",
+              "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "displayName",
+            "transform": {
+              "attributes": {
+                "name": "displayName"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "manager",
+            "transform": {
+              "attributes": {
+                "name": "Get Manager LDAP DN"
+              },
+              "type": "rule"
+            },
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "mail",
+            "transform": {
+              "attributes": {
+                "name": "email"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "password",
+            "transform": {
+              "attributes": {
+                "name": "Create Password"
+              },
+              "type": "rule"
+            },
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "secret",
+            "isMultiValued": false
+          },
+          {
+            "name": "givenName",
+            "transform": {
+              "attributes": {
+                "name": "firstname"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "sn",
+            "transform": {
+              "attributes": {
+                "name": "lastname"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "pwdLastSet",
+            "transform": {
+              "attributes": {
+                "value": "false"
+              },
+              "type": "static"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "IIQDisabled",
+            "transform": {
+              "attributes": {
+                "value": "false"
+              },
+              "type": "static"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "primaryGroupDN",
+            "transform": {
+              "attributes": {
+                "value": ""
+              },
+              "type": "static"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "description",
+            "transform": {
+              "attributes": {
+                "value": ""
+              },
+              "type": "static"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "telephoneNumber",
+            "transform": {
+              "attributes": {
+                "name": "phone"
+              },
+              "type": "identityAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "msNPAllowDialin",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "homeMDB",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "mailNickname",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "msExchHideFromAddressLists",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "SipAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "SipDomain",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "SipAddressType",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "msNPCallingStationID",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+          },
+          {
+            "name": "msRADIUSCallbackNumber",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "msRADIUSFramedRoute",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+          },
+          {
+            "name": "msRADIUSFramedIPAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "RegistrarPool",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          }
+        ]
+      },
+      {
+        "name": "Create Group",
+        "description": null,
+        "usageType": "CREATE_GROUP",
+        "fields": [
+          {
+            "name": "distinguishedName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "sAMAccountName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+          }
+        ]
+      },
+      {
+        "name": "Update Group",
+        "description": null,
+        "usageType": "UPDATE_GROUP",
+        "fields": [
+          {
+            "name": "GroupType",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "GroupScope",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "description",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "mailNickname",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          }
+        ]
+      }
+    ],
+    "managementWorkgroup": null,
+    "passwordPolicies": null
+  }
+}

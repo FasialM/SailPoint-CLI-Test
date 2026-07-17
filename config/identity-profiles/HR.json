@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "self": {
+    "id": "d2df991330b64353a008725b80bf9fec",
+    "name": "HR",
+    "type": "IDENTITY_PROFILE"
+  },
+  "object": {
+    "description": null,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "1ad96756ed3a42d8a98c0e99bbb3e342",
+      "name": "SailPoint Support"
+    },
+    "priority": 20,
+    "authoritativeSource": {
+      "type": "SOURCE",
+      "id": "7d9da568cb6849618bdf85b83c447a2b",
+      "name": "HR"
+    },
+    "identityRefreshRequired": false,
+    "identityCount": 0,
+    "identityAttributeConfig": {
+      "enabled": true,
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "userid",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "email",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "lastname",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "firstname",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "personalEmail",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "alternate_email",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "phone",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "mobile",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "city",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "city",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "country",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "country",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "department",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "department",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "userid",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "identificationNumber",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "empid",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "endDate",
+          "transformDefinition": {
+            "type": "reference",
+            "attributes": {
+              "id": "ISO8601EndDateFormat",
+              "input": {
+                "attributes": {
+                  "attributeName": "contractEndDate",
+                  "sourceName": "HR",
+                  "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+                },
+                "type": "accountAttribute"
+              }
+            }
+          }
+        },
+        {
+          "identityAttributeName": "googleemail",
+          "transformDefinition": {
+            "type": "reference",
+            "attributes": {
+              "id": "Format GCP Email",
+              "input": {
+                "attributes": {
+                  "attributeName": "empid",
+                  "sourceName": "HR",
+                  "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+                },
+                "type": "accountAttribute"
+              }
+            }
+          }
+        },
+        {
+          "identityAttributeName": "jobTitle",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "title",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "location",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "city",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "cloudLifecycleState",
+          "transformDefinition": {
+            "type": "reference",
+            "attributes": {
+              "id": "ToLower",
+              "input": {
+                "attributes": {
+                  "attributeName": "lc_state",
+                  "sourceName": "HR",
+                  "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+                },
+                "type": "accountAttribute"
+              }
+            }
+          }
+        },
+        {
+          "identityAttributeName": "manager",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "manager",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "startDate",
+          "transformDefinition": {
+            "type": "reference",
+            "attributes": {
+              "id": "ISO8601EndDateFormat",
+              "input": {
+                "attributes": {
+                  "attributeName": "contractStartDate",
+                  "sourceName": "HR",
+                  "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+                },
+                "type": "accountAttribute"
+              }
+            }
+          }
+        },
+        {
+          "identityAttributeName": "types",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "emp_type",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "workPhone",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "telephone",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "userid",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "attributeName": "userid",
+              "sourceName": "HR",
+              "sourceId": "7d9da568cb6849618bdf85b83c447a2b"
+            }
+          }
+        }
+      ]
+    },
+    "identityExceptionReportReference": null,
+    "hasTimeBasedAttr": false,
+    "id": "d2df991330b64353a008725b80bf9fec",
+    "name": "HR",
+    "created": "2026-01-28T04:25:54.770Z",
+    "modified": "2026-07-15T03:55:50.681Z"
+  }
+}

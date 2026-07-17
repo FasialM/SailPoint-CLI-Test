@@ -1,0 +1,2565 @@
+{
+  "version": 1,
+  "self": {
+    "id": "b665875ef4c74f06a564e614fbd4dd1c",
+    "name": "Microsoft Entra ID",
+    "type": "SOURCE"
+  },
+  "object": {
+    "id": "b665875ef4c74f06a564e614fbd4dd1c",
+    "name": "Microsoft Entra ID",
+    "type": "b7e9374a-3c50-4b51-8880-e501f947bbf8",
+    "connectorClass": "",
+    "connectorScriptName": "Microsoft-Entra",
+    "description": "Entra ID",
+    "deleteThreshold": 10,
+    "provisionAsCsv": false,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "3ca3a84641db4c168372dc2742c46343",
+      "name": "yash.mehta"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "features": [
+      "AUTHENTICATE",
+      "APPLICATION_DISCOVERY",
+      "AI_AGENT_AGGREGATION",
+      "MACHINE_IDENTITY_AGGREGATION"
+    ],
+    "schemas": [
+      {
+        "nativeObjectType": "User",
+        "identityAttribute": "objectId",
+        "displayAttribute": "userPrincipalName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "accountEnabled",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "True if the account is enabled; otherwise, false",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "azureRoleAssignments",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "6f6e485f768e48e4b17feedce2407880",
+              "name": "azureRoleAssignment"
+            },
+            "description": "Azure Role Assignments assigned to user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "city",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The city in which the user is located",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "country",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The country/region in which the user is located",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "department",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name for the department in which the user works",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "dirSyncEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether this object was synced from the on-premises directory",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name displayed in the address book for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "facsimileTelephoneNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The telephone number of the user's business fax machine",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "givenName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "First name of user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "groups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "b1bd5025e9484fad9deb26feed6fa387",
+              "name": "group"
+            },
+            "description": "Groups assigned to a user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "immutableId",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "This property is used to associate an on-premises Active Directory user account to their Azure AD user object",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "jobTitle",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The user's job title",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "lastDirSyncTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates the last time at which the object was synced with the on-premises directory",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The SMTP address for the user, for example, \"john@contoso.onmicrosoft.com\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The mail alias for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mobile",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The primary cellular telephone number for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "onPremisesSecurityIdentifier",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Contains the on-premises security identifier (SID) for the user that was synchronized from on-premises to the cloud",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "otherMails",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "A list of additional email addresses for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "passwordPolicies",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies password policies for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "physicalDeliveryOfficeName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The office location in the user's place of business",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "postalCode",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The ZIP OR postal code for the user's postal address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "proxyAddresses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Proxy addresses, for example: [\"SMTP: bob@contoso.com\", \"smtp: bob@sales.contoso.com\"]",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "0b38ec02b23245eb8b1d211a4f26b191",
+              "name": "role"
+            },
+            "description": "Administrator Role assigned to user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "sipProxyAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies the voice over IP (VOIP) session initiation protocol (SIP) address for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "state",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The state or province in the user's address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "streetAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The street address of the user's place of business",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "surname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Last name of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "telephoneNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The primary telephone number of the user's place of business",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "usageLocation",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "A two letter country code indicating usage location",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "userPrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The user principal name (UPN) of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "userType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Manager of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "creationType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether the user account for an Azure Active Directory B2C tenant is a local account or not",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "identities",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Represents the identities that can be used to sign in to this user account which can be either local or social account",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "accessPackages",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "ff790fe8d7bc41a288469396995bcbf1",
+              "name": "accessPackage"
+            },
+            "description": "List of Access Packages assigned to user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "channels",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "dd644b7faea341528c64e02796cfaeeb",
+              "name": "channel"
+            },
+            "description": "List of channel membership of a user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "assignedLicenses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The licenses that are assigned to the user",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "assignedPlans",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "272e3dd0280c4661b0f53f615791a803",
+              "name": "servicePlan"
+            },
+            "description": "The licenses that are assigned to the user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "disabledPlans",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The plans that are not assigned to user",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "azureADEligibleRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "551cd1f84c594ade863f56e756d8d134",
+              "name": "azureADEligibleRole"
+            },
+            "description": "List of Azure AD Eligible Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "azureADActiveRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "0596d61c4a5548ea9d0829c9c14a3b0b",
+              "name": "azureADActiveRole"
+            },
+            "description": "List of Azure AD Active Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "azureEligibleRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "3f4931dd3ff74d6a8608bcc9ddf227cc",
+              "name": "azureEligibleRole"
+            },
+            "description": "List of Azure Eligible Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "azureActiveRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "8a5486c103c84ae7bc05b70773d2cd9d",
+              "name": "azureActiveRole"
+            },
+            "description": "List of Azure Active Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          },
+          {
+            "name": "administrativeUnits",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+              "type": "CONNECTOR_SCHEMA",
+              "id": "8c37743f7b5047f991ade65a68595177",
+              "name": "administrativeUnit"
+            },
+            "description": "List of administrativeUnits to which user belongs to",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+          }
+        ],
+        "id": "5d3a483382ab416684b3d824666f58e9",
+        "name": "account",
+        "created": "2026-03-10T00:09:54.159Z",
+        "modified": "2026-07-15T03:55:43.449Z"
+      },
+      {
+        "nativeObjectType": null,
+        "identityAttribute": "identity",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {
+          "datasetType": "std:agent",
+          "datasetId": "azure:foundry"
+        },
+        "attributes": [
+          {
+            "name": "created_at",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ISO timestamp when the assistant was created.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "identity",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier of the agent with combination of ProjectName and AgentId.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "model",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The model used by the assistant.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name of the assistant.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "2d317c134059474caa6c765887acf7fe",
+        "name": "Azure Foundry",
+        "created": "2026-03-10T00:09:54.159Z",
+        "modified": "2026-07-15T03:55:43.647Z"
+      },
+      {
+        "nativeObjectType": null,
+        "identityAttribute": "identity",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {
+          "datasetType": "std:agent",
+          "datasetId": "microsoft:copilot"
+        },
+        "attributes": [
+          {
+            "name": "created_at",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ISO timestamp when the agent was created.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of the Copilot agent.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "identity",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier of the Copilot agent.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name of the Copilot agent.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "owner",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Owner of the agent.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "status",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Status of the agent (Active or Inactive).",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "updated_at",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ISO timestamp when the agent was last updated.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "54d3188884f4422d8eacf65de22bbefe",
+        "name": "Microsoft Studio Copilot",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:43.800Z"
+      },
+      {
+        "nativeObjectType": "group",
+        "identityAttribute": "objectId",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": "memberOf",
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "dirSyncEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether this group was synced from the on-premises directory.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "lastDirSyncTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates the last time at which the group was synced with the on-premises directory.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "SMTP address for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mailEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether the group is mail-enabled",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Mail alias for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "objectId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group ID.This is an Account ID which must not be changed.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "onPremisesSecurityIdentifier",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Contains the on-premises security identifier (SID) for the group that was synchronized from on-premises to the cloud.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "owners",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Owner of the group.",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "proxyAddresses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Proxy addresses of the group.",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "securityEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether the group is a security group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "teamsEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether teams has been enabled for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "groupTypes",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the group. Blank for Security and /or Unified for Office 365 type of groups.For example, Unified for Office 365 group.",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Hierarchy Attribute",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "b1bd5025e9484fad9deb26feed6fa387",
+        "name": "group",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:43.954Z"
+      },
+      {
+        "nativeObjectType": "role",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The description for the Microsoft Entra ID role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the Microsoft Entra ID role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the Microsoft Entra ID role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isBuiltIn",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Flag indicating whether the role is part of the default set included in Microsoft Entra ID or a custom role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isEnabled",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Flag indicating whether the role is enabled for assignment. If false the role is not available for assignment",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "rolePermissions",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of permissions included in the role",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "0b38ec02b23245eb8b1d211a4f26b191",
+        "name": "role",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:44.112Z"
+      },
+      {
+        "nativeObjectType": "servicePlan",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique identifier for the service plan which is a combination of skuId and servicePlanId separated by colon (:).",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of service plan which is a combination of skuPartNumber and servicePlanName",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "skuPartNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The SKU part number of the License Pack. For example, AAD_PREMIUM.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "appliesTo",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object types to which the license pack can be assigned. For example: User, Company.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "servicePlanName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name of the service plan.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "provisioningStatus",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The provisioning status of the service plan.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "272e3dd0280c4661b0f53f615791a803",
+        "name": "servicePlan",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:44.268Z"
+      },
+      {
+        "nativeObjectType": "azureRoleAssignment",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure Role Assignment ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "resource",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of the resource on which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of the role which can be assigned on resource",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "6f6e485f768e48e4b17feedce2407880",
+        "name": "azureRoleAssignment",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:44.431Z"
+      },
+      {
+        "nativeObjectType": "managementGroup",
+        "identityAttribute": "id",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Fully qualified ID for the management group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Friendly name of the management group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the management group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the resource",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "aff2cc24c61c4724b90e6034fc9e2e98",
+        "name": "managementGroup",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:44.582Z"
+      },
+      {
+        "nativeObjectType": "subscription",
+        "identityAttribute": "subscriptionId",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "subscriptionId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object Id of the subscription",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Subscription display name.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "state",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Subscription state",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "authorizationSource",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Authorization source of request",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Fully qualified ID for the subscription",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "tenantId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Subscription tenant ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "managedByTenants",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of tenants managing subscription",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "73acf5167b6a463d940d8f794db8c742",
+        "name": "subscription",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:44.742Z"
+      },
+      {
+        "nativeObjectType": "resourceGroup",
+        "identityAttribute": "id",
+        "displayAttribute": "name",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ID of the resource group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "location",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Location of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "provisioningState",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Provisioning state of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "ddcd8ae9a9a2440fb0c04c9224577829",
+        "name": "resourceGroup",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:44.919Z"
+      },
+      {
+        "nativeObjectType": "channel",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Decription of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The channel's unique identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "email",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Email address of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "webUrl",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Hyperlink of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "membershipType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "owners",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The list of owners of the private channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "createdDateTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Creation timestamp of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isFavoriteByDefault",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Indicates whether the channel should automatically be marked 'favorite' for all members of the team",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "teamEmail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The email address of the parent team",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "dd644b7faea341528c64e02796cfaeeb",
+        "name": "channel",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:45.074Z"
+      },
+      {
+        "nativeObjectType": "accessPackage",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique identifier of the Access Package.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name made by combining Access Package name and Policy name.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of the Access Package.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "policyDescription",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of the Access Package's policy.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "expiration",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Expiration time for the Access Package's policy.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isHidden",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Indicates whether the Access Package is hidden from end users on My Access portal.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "catalog",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Container where the Access Package resides",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "Resource Roles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates what all resources are present in access package with role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "ff790fe8d7bc41a288469396995bcbf1",
+        "name": "accessPackage",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:45.275Z"
+      },
+      {
+        "nativeObjectType": "applicationRole",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "spn_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of service principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "appRole_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "allowedMemberTypes",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Allowed member types for application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "States whether the application role is enabled or not",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "value",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Value of the application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "1879a7edf8af4770aecaa86eae62c08b",
+        "name": "applicationRole",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:45.443Z"
+      },
+      {
+        "nativeObjectType": "adminConsentedPermission",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "spn_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of service principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "permission_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Allowed types for admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "States whether the admin consented permission is enabled or not",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "value",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Value of the admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "e4bb8baa3e394d869890399590b810d7",
+        "name": "adminConsentedPermission",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:45.633Z"
+      },
+      {
+        "nativeObjectType": "azureADEligibleRole",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Eligible Role Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure AD Eligible Role ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isBuiltIn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether role is custom or built-in",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "scope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Scope at which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "551cd1f84c594ade863f56e756d8d134",
+        "name": "azureADEligibleRole",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:45.817Z"
+      },
+      {
+        "nativeObjectType": "azureADActiveRole",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Active AD Role Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure AD Active Role ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isBuiltIn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether role is custom or built-in",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "scope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Scope at which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "0596d61c4a5548ea9d0829c9c14a3b0b",
+        "name": "azureADActiveRole",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:46.004Z"
+      },
+      {
+        "nativeObjectType": "azureEligibleRole",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Eligible Role Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure Eligible Role ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isBuiltIn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether role is custom or built-in",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "scope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Scope at which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "3f4931dd3ff74d6a8608bcc9ddf227cc",
+        "name": "azureEligibleRole",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:46.156Z"
+      },
+      {
+        "nativeObjectType": "azureActiveRole",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Active Role Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure Active Role ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isBuiltIn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether role is custom or built-in",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "scope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Scope at which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "8a5486c103c84ae7bc05b70773d2cd9d",
+        "name": "azureActiveRole",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:46.314Z"
+      },
+      {
+        "nativeObjectType": "administrativeUnit",
+        "identityAttribute": "id",
+        "displayAttribute": "displayName",
+        "hierarchyAttribute": null,
+        "includePermissions": false,
+        "features": [],
+        "configuration": {},
+        "attributes": [
+          {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Fully qualified ID for the Administrative Unit",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Friendly name of the Administrative Unit",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of Administrative Unit",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "isMemberManagementRestricted",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Description of Administrative Unit",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "membershipRule",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Membership Rule",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "membershipType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Membership Type",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "membershipRuleProcessingState",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Membership Rule Processing State",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          },
+          {
+            "name": "visibility",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Visibility",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+          }
+        ],
+        "id": "8c37743f7b5047f991ade65a68595177",
+        "name": "administrativeUnit",
+        "created": "2026-03-10T00:09:54.160Z",
+        "modified": "2026-07-15T03:55:46.492Z"
+      }
+    ],
+    "connectorAttributes": {
+      "healthCheckTimeout": 60,
+      "spConnectorSupportsCustomSchemas": "true",
+      "supportsAdvancedGroupFilter": false,
+      "supportsDeltaAgg": "true",
+      "idnProxyType": "sp-connect",
+      "deltaAggregationEnabled": true,
+      "pageSize": "100",
+      "connectionType": "direct",
+      "spConnectorInstanceId": "a6b52f3f-401d-4670-adad-5aaec7578c66",
+      "recommendationStatus": "ERROR",
+      "aggregateAllGroups": true,
+      "cloudIdentityProfileName": "Micorsoft Entra ID",
+      "aggregateGroupHierarchy": false,
+      "userFilters": "userType eq 'Guest' and accountEnabled eq true",
+      "spConnectorSpecId": "b7e9374a-3c50-4b51-8880-e501f947bbf8",
+      "deleteThresholdPercentage": 10,
+      "supportsStatefulCommands": "true",
+      "cloudAuthoritativeSourcePrecedence": 40,
+      "cloudCacheUpdate": "1784087746628",
+      "templateApplication": "Microsoft Entra",
+      "encrypted": "clientSecret, clientCertificate, privateKeyPassword, private_key, refresh_token, exchangeUserPassword",
+      "healthy": false,
+      "supportsAdvancedAccountFilter": true,
+      "cloudDisplayName": "Microsoft Entra ID",
+      "connectorName": "Microsoft Entra",
+      "grantType": "CLIENT_CREDENTIALS",
+      "since": "2026-03-10T01:51:51.521Z",
+      "status": "SOURCE_STATE_FAILURE_SOURCE"
+    },
+    "crossTenantConnectorAttributes": {},
+    "correlationConfigDetails": {
+      "attributeAssignments": [
+        {
+          "complex": false,
+          "property": "email",
+          "operation": "EQ",
+          "value": "userPrincipalName",
+          "ignoreCase": true,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 1
+        },
+        {
+          "complex": false,
+          "property": "email",
+          "operation": "EQ",
+          "value": "mail",
+          "ignoreCase": true,
+          "matchMode": null,
+          "filterString": null,
+          "sequence": 2
+        }
+      ],
+      "id": "0453ac4a6bd7449f876f92d4ef6dd9e2",
+      "name": "b665875ef4c74f06a564e614fbd4dd1c Account Correlation Config"
+    },
+    "managerCorrelationMapping": null,
+    "provisioningPolicies": [
+      {
+        "name": "Account",
+        "description": null,
+        "usageType": "CREATE",
+        "fields": [
+          {
+            "name": "accountType",
+            "transform": {
+              "type": "static",
+              "attributes": {
+                "value": "User"
+              }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "userPrincipalName",
+            "transform": {
+              "type": "rule",
+              "attributes": {
+                "name": "Create Unique Account ID"
+              }
+            },
+            "attributes": {
+              "template": "$(firstname).$(lastname)$(uniqueCounter)@YOURDOMAIN.COM"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "password",
+            "transform": {
+              "type": "rule",
+              "attributes": {
+                "name": "Create Password"
+              }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "secret",
+            "isMultiValued": false
+          },
+          {
+            "name": "displayName",
+            "transform": {
+              "type": "identityAttribute",
+              "attributes": {
+                "name": "displayName"
+              }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "mailNickname",
+            "transform": {
+              "type": "rule",
+              "attributes": {
+                "name": "Create Unique Account ID"
+              }
+            },
+            "attributes": {
+              "template": "$(firstname).$(lastname)$(uniqueCounter)"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "accountEnabled",
+            "transform": {
+              "type": "static",
+              "attributes": {
+                "value": "true"
+              }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "department",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "jobTitle",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "passwordPolicies",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "otherMails",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "givenName",
+            "transform": {
+              "type": "identityAttribute",
+              "attributes": {
+                "name": "firstname"
+              }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "surname",
+            "transform": {
+              "type": "identityAttribute",
+              "attributes": {
+                "name": "lastname"
+              }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "usageLocation",
+            "transform": {
+              "type": "static",
+              "attributes": {
+                "value": "United States;US"
+              }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "forceChangePasswordNextSignIn",
+            "transform": {
+              "type": "static",
+              "attributes": {
+                "value": "true"
+              }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "country",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "state",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "city",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "streetAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "postalCode",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "physicalDeliveryOfficeName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "telephoneNumber",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "mobile",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "facsimileTelephoneNumber",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "invitedUserEmailAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "inviteRedirectUrl",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "sendInvitationMessage",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "customizedMessageBody",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "invitedUserDisplayName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "invitedUserUsageLocation",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "signInNameType",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "signInNameValue",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "localAccountDisplayName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+          },
+          {
+            "name": "enableLocalAccount",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          },
+          {
+            "name": "b2cPassword",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "secret",
+            "isMultiValued": false
+          },
+          {
+            "name": "b2cForceChangePasswordNextLogin",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+          }
+        ]
+      }
+    ],
+    "managementWorkgroup": null,
+    "passwordPolicies": null
+  }
+}

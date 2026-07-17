@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "self": {
+    "id": "6a6eea93802f4100b7773c07ec9c4835",
+    "name": "ISC Admins",
+    "type": "IDENTITY_PROFILE"
+  },
+  "object": {
+    "description": null,
+    "owner": {
+      "type": "IDENTITY",
+      "id": "1ad96756ed3a42d8a98c0e99bbb3e342",
+      "name": "SailPoint Support"
+    },
+    "priority": 10,
+    "authoritativeSource": {
+      "type": "SOURCE",
+      "id": "7efea78cb2ce49b9863833dfca649a99",
+      "name": "ISC Admins"
+    },
+    "identityRefreshRequired": false,
+    "identityCount": 14,
+    "identityAttributeConfig": {
+      "enabled": true,
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "ISC Admins",
+              "attributeName": "name",
+              "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "ISC Admins",
+              "attributeName": "e-mail",
+              "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "ISC Admins",
+              "attributeName": "familyName",
+              "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "ISC Admins",
+              "attributeName": "givenName",
+              "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "personalEmail",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "ISC Admins",
+              "attributeName": "e-mail",
+              "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "phone",
+          "transformDefinition": {
+            "type": "reference",
+            "attributes": {
+              "id": "E.164 Phone Format",
+              "input": {
+                "type": "accountAttribute",
+                "attributes": {
+                  "sourceName": "ISC Admins",
+                  "attributeName": "phone",
+                  "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+                }
+              }
+            }
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "ISC Admins",
+              "attributeName": "name",
+              "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "types",
+          "transformDefinition": {
+            "type": "accountAttribute",
+            "attributes": {
+              "sourceName": "Microsoft Entra ID",
+              "attributeName": "userType",
+              "sourceId": "b665875ef4c74f06a564e614fbd4dd1c"
+            }
+          }
+        },
+        {
+          "identityAttributeName": "workPhone",
+          "transformDefinition": {
+            "type": "reference",
+            "attributes": {
+              "id": "E.164 Phone Format",
+              "input": {
+                "type": "accountAttribute",
+                "attributes": {
+                  "sourceName": "ISC Admins",
+                  "attributeName": "phone",
+                  "sourceId": "7efea78cb2ce49b9863833dfca649a99"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "identityExceptionReportReference": null,
+    "hasTimeBasedAttr": false,
+    "id": "6a6eea93802f4100b7773c07ec9c4835",
+    "name": "ISC Admins",
+    "created": "2026-01-28T04:21:00.725Z",
+    "modified": "2026-07-15T03:55:50.920Z"
+  }
+}
