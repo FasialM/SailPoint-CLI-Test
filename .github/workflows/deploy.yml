@@ -23,7 +23,6 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
 
-    # Dynamically select environment name based on manual trigger or branch name
     environment:
       name: >-
         ${{ 
@@ -44,11 +43,30 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y curl jq
 
+      - name: Install SailPoint CLI
+        run: |
+          PINNED_VERSION="2.2.12"
+          echo "Downloading SailPoint CLI $PINNED_VERSION..."
+          DOWNLOAD_URL="https://github.com/sailpoint-oss/sailpoint-cli/releases/download/${PINNED_VERSION}/sail_${PINNED_VERSION}_linux_amd64.deb"
+          echo "URL: $DOWNLOAD_URL"
+          curl -L -o sail.deb "$DOWNLOAD_URL"
+          sudo dpkg -i sail.deb
+          rm -f sail.deb
+
+      - name: Check for SailPoint CLI Update
+        run: |
+          PINNED_VERSION="2.2.12"
+          LATEST_VERSION=$(curl -s https://api.github.com/repos/sailpoint-oss/sailpoint-cli/releases/latest | jq -r '.tag_name')
+          # Remove potential 'v' prefix from latest tag for accurate comparison
+          LATEST_CLEAN="${LATEST_VERSION#v}"
+          if [ "$PINNED_VERSION" != "$LATEST_CLEAN" ]; then
+            echo "::warning:: [UPDATE AVAILABLE] A newer version of the SailPoint CLI is available ($LATEST_VERSION). Pinned version is $PINNED_VERSION. Consider updating."
+          else
+            echo "SailPoint CLI is up to date."
+          fi
+
       - name: Resolve Environment
         run: |
-          # Use the environment assigned to the job
-          ENV_NAME="${{ steps.get-env.outputs.env || vars.ENV_NAME }}"
-          # Fallback to resolving manually in bash
           TARGET_ENV=""
           if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
             TARGET_ENV="${{ github.event.inputs.environment }}"
@@ -76,7 +94,7 @@ jobs:
             echo "SAIL_CLIENT_SECRET=${{ secrets.DEV_CLIENT_SECRET }}" >> $GITHUB_ENV
           fi
 
-      - name: Run Deployment Script
+      - name: Run CLI Deployment Script
         run: |
-          chmod +x scripts/deploy.sh
-          ./scripts/deploy.sh
+          chmod +x scripts/deploy_cli.sh
+          ./scripts/deploy_cli.sh
