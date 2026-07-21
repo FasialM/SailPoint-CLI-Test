@@ -1,9 +1,9 @@
 {
   "name": "Admin",
   "productName": "Test",
-  "actionButtonColor": "228B22",
-  "activeLinkColor": "228B22",
-  "navigationColor": "228B22",
+  "actionButtonColor": "#228B22",
+  "activeLinkColor": "#228B22",
+  "navigationColor": "#228B22",
   "emailFromAddress": null,
   "standardLogoURL": null,
   "loginInformationalMessage": null
